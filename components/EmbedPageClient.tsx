@@ -21,7 +21,8 @@ function buildInitialState(points: EcosystemPoint[]): Record<EcosystemType, bool
     coworking: false,
     edu: false,
     big_tech: false,
-    funding: false
+    funding: false,
+    nata: false
   };
 
   points.forEach((point) => {

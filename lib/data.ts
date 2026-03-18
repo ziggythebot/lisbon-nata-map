@@ -129,10 +129,7 @@ function toEcosystemPoint(record: Record<string, string>): EcosystemPoint | null
     latitude,
     longitude,
     type,
-    source_url: undefined,
-    website: undefined,
-    notes: record.notes || undefined,
-    twitter: undefined
+    notes: record.notes || undefined
   };
 }
 

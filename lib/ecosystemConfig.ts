@@ -1,8 +1,9 @@
 import { EcosystemType } from "@/lib/types";
 
-export const ECOSYSTEM_ORDER: EcosystemType[] = ["vc", "funding", "ai", "ai_bio", "fintech", "web3", "coworking", "edu", "big_tech"];
+export const ECOSYSTEM_ORDER: EcosystemType[] = ["nata"];
 
 export const ECOSYSTEM_META: Record<EcosystemType, { label: string; color: string }> = {
+  nata: { label: "Pastel de Nata", color: "#f59e0b" },
   vc: { label: "VC", color: "#3b82f6" },
   funding: { label: "Funding", color: "#eab308" },
   ai: { label: "AI", color: "#ec4899" },
